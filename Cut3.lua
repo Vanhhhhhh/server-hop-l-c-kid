@@ -42,7 +42,7 @@ getgenv().Configs = {
     ["Hop Fruits"] = false; -- Bật để hop tìm trái 1M lên sea 3
     ["Hop Near"] = {Enabled = false; Distance = 500;};-- Hop khi có người chơi khác ở gần i'm gay
     ["Webhook"] = {
-        ["URL"] = "https://discord.com/api/webhooks/1369236489032175697/1C2B3XpDDwU5bRW6b5KuptMcV_rrfbPIQWR8YJECPGm-BcVk37kHgemawiKKnvpPPaZ7"; -- Discord webhook URL; để trống để tắt
+        ["URL"] = "https://discord.com/api/webhooks/1579823930187980891/v9_37Icjd6LHeyHG9OMZZGK8z8uTCT2qPwKJCerQ6p-cXc-bGWh-U0nBCb4WNWzqxHJo"; -- Discord webhook URL; để trống để tắt
         ["Interval"] = 600; -- Gửi báo cáo mỗi 300 giây
     };
 };
